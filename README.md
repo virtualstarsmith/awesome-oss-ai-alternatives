@@ -74,6 +74,7 @@ Local or self-hosted coding agents and copilots: Cursor, Copilot, Codeium replac
 - [**NousResearch/hermes-agent**](https://github.com/NousResearch) — Self-improving AI agent with FTS5 cross-session memory. *(alt: Claude Code / Cursor Composer)*
 - [**voideditor/void**](https://github.com/voideditor/void) — Open-source Cursor alternative with privacy-first design. *(alt: Cursor)*
 - [**trypear/pear-ai**](https://github.com/trypear/pearai-master) — Open-source AI code editor forked from VS Code. *(alt: Cursor)*
+- [**integry/propr**](https://github.com/integry/propr) — Self-hosted coding-agent orchestration that runs GitHub issues in parallel with Docker and Git worktree isolation and opens reviewable pull requests. / 自托管编码 Agent 编排工具，使用 Docker 容器和 Git worktree 隔离并行任务，将 GitHub Issue 转成可供审核的 Pull Request。 *(alt: Devin)*
 
 ---
 
