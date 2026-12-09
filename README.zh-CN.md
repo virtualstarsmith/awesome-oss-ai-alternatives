@@ -74,6 +74,7 @@ AI 原生设计工具与设计系统 Skill 包，对应 Figma + Magician + 各�
 - [**NousResearch/hermes-agent**](https://github.com/NousResearch) — 自改进 AI Agent，带 FTS5 跨会话记忆。 *(alt: Claude Code / Cursor Composer)*
 - [**voideditor/void**](https://github.com/voideditor/void) — 开源 Cursor 替代品，隐私优先设计。 *(alt: Cursor)*
 - [**trypear/pear-ai**](https://github.com/trypear/pearai-master) — 基于 VS Code 的开源 AI 代码编辑器。 *(alt: Cursor)*
+- [**integry/propr**](https://github.com/integry/propr) — Self-hosted coding-agent orchestration that runs GitHub issues in parallel with Docker and Git worktree isolation and opens reviewable pull requests. / 自托管编码 Agent 编排工具，使用 Docker 容器和 Git worktree 隔离并行任务，将 GitHub Issue 转成可供审核的 Pull Request。 *(alt: Devin)*
 
 ---
 
