@@ -47,6 +47,7 @@
 - [**khoj-ai/khoj**](https://github.com/khoj-ai/khoj) — 个人 AI 第二大脑，对接 Obsidian / Notion / 邮件。 *(alt: NotebookLM / Notion AI)*
 - [**danny-avila/LibreChat**](https://github.com/danny-avila/LibreChat) — 增强版 ChatGPT 克隆，支持多 AI 提供商，25K★。 *(alt: ChatGPT Plus)*
 - [**oobabooga/text-generation-webui**](https://github.com/oobabooga/text-generation-webui) — 本地运行 LLM 的 Gradio 界面，支持 LoRA 训练。 *(alt: ChatGPT)*
+- [**ouba-studio/ouba-chat-export-viewer**](https://github.com/ouba-studio/ouba-chat-export-viewer) — 纯本地离线浏览与解析 Character.AI、PolyBuzz 与 Tavern 聊天导出的开源工具，MIT 协议。 *(alt: Character.AI 云端历史锁仓)*
 
 ---
 

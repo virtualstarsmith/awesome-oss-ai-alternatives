@@ -47,6 +47,7 @@ Self-hosted chat front-ends. The "private ChatGPT for my team / company / homela
 - [**khoj-ai/khoj**](https://github.com/khoj-ai/khoj) — Personal AI "second brain" over your notes & files. *(alt: NotebookLM / Notion AI)*
 - [**danny-avila/LibreChat**](https://github.com/danny-avila/LibreChat) — Enhanced ChatGPT clone with multi-provider support, 25K★. *(alt: ChatGPT Plus)*
 - [**oobabooga/text-generation-webui**](https://github.com/oobabooga/text-generation-webui) — Gradio web UI for running LLMs locally with LoRA training. *(alt: ChatGPT)*
+- [**ouba-studio/ouba-chat-export-viewer**](https://github.com/ouba-studio/ouba-chat-export-viewer) — Offline, 100% local browser reader for Character.AI, PolyBuzz and Tavern chat exports. *(alt: Character.AI / proprietary cloud history viewers)*
 
 ---
 
